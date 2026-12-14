@@ -14,6 +14,6 @@ My MSc work included spending forecasts and customer segmentation in Python and 
 
 Also see [Football Fixture Load](https://github.com/Haayousef/data-science-portfolio/tree/main/projects/football-operations) for sports analytics and an editable Power BI project, and [Utility Billing Reconciliation](https://github.com/Haayousef/data-science-portfolio/tree/main/projects/utility-billing) for exception triage and data quality.
 
-The analytics demos use synthetic data and were prepared with AI assistance. The robotics case study describes my MSc work without publishing lab code or data.
+The analytics demos use synthetic data. The robotics case study describes my MSc work without publishing lab code or data.
 
 [Browse the full portfolio](https://github.com/Haayousef/data-science-portfolio)
