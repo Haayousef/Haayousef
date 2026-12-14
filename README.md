@@ -8,7 +8,7 @@ I have a background in electrical and electronic engineering. At Surrey I worked
 
 | Focus | Project | What to look at |
 | --- | --- | --- |
-| Sports analytics & BI | [Football Fixture Load](https://github.com/Haayousef/data-science-portfolio/tree/main/projects/football-operations) | A SQL dashboard that flags short turnarounds in a simulated league, with Power Query and DAX source for Power BI. |
+| Sports analytics & BI | [Football Fixture Load](https://github.com/Haayousef/data-science-portfolio/tree/main/projects/football-operations) | A SQL dashboard that flags short turnarounds in a simulated league, with an editable Power BI project and embedded synthetic data. |
 | BI & reporting | [Retail Performance Explorer](https://github.com/Haayousef/data-science-portfolio#run-the-retail-project) | A Python and SQLite pipeline that reconciles sales back to order lines. The dashboard tracks sales, orders, distinct customers and average order value. |
 | Data quality & operations | [Utility Billing Reconciliation](https://github.com/Haayousef/data-science-portfolio/tree/main/projects/utility-billing) | Recalculates charges from meter readings and tariffs, then separates missing or duplicate records from comparable billing differences. |
 | Commercial analytics | [Marketing Incrementality](https://github.com/Haayousef/data-science-portfolio/tree/main/projects/marketing-incrementality) | A randomized holdout, an uncertainty interval and a break-even test for deciding whether to increase ad spend. |
